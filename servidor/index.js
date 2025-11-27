@@ -9,7 +9,7 @@ app.use(cors());
 const dbConfig = {
     host: 'localhost',
     user: 'root',           
-    password: 'Aranita4525', 
+    password: 'TuPassword', 
     database: 'Gestion_Proyectos', 
     port: 3306
 };
